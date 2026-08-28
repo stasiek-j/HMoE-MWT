@@ -1,0 +1,51 @@
+# Environment & Virtualenvs
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Byte-compiled / Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs, Checkpoints & Outputs
+logs/
+lightning_logs/
+wandb/
+checkpoints/
+epoch1_ckpt/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+*.log
+occlussion_vis.png
+occlusion_vis.png
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Data directories (if local downloads)
+data/data/
+data/MNIST/
+
+# Tests 
+tests/
+README_old.md

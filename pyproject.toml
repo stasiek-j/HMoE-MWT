@@ -1,0 +1,24 @@
+[project]
+name = "HMoE-MWT"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "einops>=0.8.1",
+    "scipy>=1.15.3",
+    "trimesh>=4.7.1",
+    "wandb>=0.21.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.3",
+    "nibabel>=5.3.2",
+    "notebook>=7.4.4",
+    "opencv-python>=4.12.0.88",
+    "pandas>=2.3.1",
+    "pandas-stubs==2.3.0.250703",
+    "pytorch-lightning>=2.5.2",
+    "scikit-learn>=1.7.1",
+    "torch>=2.7.1",
+    "torchvision>=0.22.1",
+    "transformers>=4.54.1",
+    "calflops>=0.3.2",
+    "seaborn>=0.13.2",
+]
