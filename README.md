@@ -10,12 +10,11 @@ Official repository accompanying the paper **"Weight-Space Mixture-of-Experts fo
 
 ## 📌 Overview
 
-This codebase extends the **Meta-Weight Transformer (MWT)** framework to introduce **Hierarchical Weight-Space Mixture-of-Experts (MoE)** architectures for processing and classifying Implicit Neural Representations (INRs). Additionally, it includes experiments for interpretability and occlusion analysis on neural weight spaces.
+This codebase extends the **Meta-Weight Transformer (MWT)** framework to introduce **Hierarchical Weight-Space Mixture-of-Experts (MoE)** architectures for processing and classifying Implicit Neural Representations (INRs). 
 
 ### Key Contributions & Features
 * 🧠 **Weight-Space MoE Architectures**: Specialized Mixture-of-Experts design operating directly on INR weight spaces.
 * 🌿 **Hierarchical MoE**: Support for multi-level routing (layer-level, token-level, and global expert routing).
-* 🔍 **Interpretability Experiments**: Evaluation scripts and tools for analyzing expert selection and occlusion sensitivity. (More experiments from the paper to come.)
 * ⚡ **Fast & Modern Tooling**: Environment and execution managed seamlessly via [`uv`](https://github.com/astral-sh/uv).
 
 ---
@@ -60,12 +59,6 @@ uv run train.py --name cifar_wt_run --dataset cifar10 --model WT --config MWT
 uv run train.py --name cifar_nfn_run --dataset cifar10 --model NFN_NP
 ```
 
-### 3. Interpretability & Occlusion Analysis
-To run occlusion-based neuron importance visualization on trained models:
-
-```bash
-uv run occlusion.py --ckpt <PATH_TO_CHECKPOINT> --weights <PATH_TO_WEIGHT_OFFSETS>
-```
 
 ---
 
