@@ -15,7 +15,7 @@ This codebase extends the **Meta-Weight Transformer (MWT)** framework to introdu
 ### Key Contributions & Features
 * 🧠 **Weight-Space MoE Architectures**: Specialized Mixture-of-Experts design operating directly on INR weight spaces.
 * 🌿 **Hierarchical MoE**: Support for multi-level routing (layer-level, token-level, and global expert routing).
-* 🔍 **Interpretability Experiments**: Evaluation scripts and tools for analyzing expert selection and occlusion sensitivity.
+* 🔍 **Interpretability Experiments**: Evaluation scripts and tools for analyzing expert selection and occlusion sensitivity. (More experiments from the paper to come.)
 * ⚡ **Fast & Modern Tooling**: Environment and execution managed seamlessly via [`uv`](https://github.com/astral-sh/uv).
 
 ---
